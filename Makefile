@@ -9,6 +9,6 @@ rtdetr:     ; python train.py --model rtdetr-l.pt --name rtdetr --mixup 0.15 --b
 eval:       ; python evaluate.py --weights baseline=runs/baseline/weights/best.pt improved=runs/improved/weights/best.pt
 optimize:   ; python optimize.py --weights runs/improved/weights/best.pt
 errors:     ; python error_analysis.py --weights runs/improved/weights/best.pt
-run:        ; streamlit run app.py
-api:        ; uvicorn api:app --host 0.0.0.0 --port 8000
+run:        ; python -m streamlit run app.py
+api:        ; python -m uvicorn api:app --host 0.0.0.0 --port 8900
 docker:     ; docker build -t neu-det . && docker run -p 8000:8000 neu-det
