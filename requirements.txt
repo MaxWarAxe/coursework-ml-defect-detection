@@ -1,0 +1,12 @@
+ultralytics>=8.3
+fastapi
+uvicorn[standard]
+python-multipart
+streamlit
+onnx
+onnxruntime
+huggingface_hub
+scikit-learn
+pandas
+matplotlib
+opencv-python-headless
